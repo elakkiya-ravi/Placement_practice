@@ -1,0 +1,62 @@
+#include<stdio.h>
+int main()
+{
+   /*//1.print two decimal no with two decimal values
+ float a=6.9;
+ float b=10.8;
+ printf("%.2f %.2f",a,b);*/
+ // 2.print int into hexadecimal
+ /*int a=98;
+ int b=28;
+ printf("%x\n%x",a,b);*/
+/* //3.print int into octal
+ int a=767;
+ int c=987;
+ printf("%o\n%o",a,c);*/
+ /*//4.print ascii of int
+ char ch='Z';
+ printf("%d",ch);*/
+ //5.print plus and minus
+ /*
+ int a=245;
+ unsigned int b=-256;
+ printf("%d\n%d",a,b);*/
+//print plus and minus
+ int a=245;
+ unsigned int b=256;
+ printf("%+d\n%d",a,-b);
+//print minimum number
+ int a=4;
+ int b=9;
+ printf("%d\n%d",(a<b)? a:b);
+}
+//swapping two numbers
+#include<stdio.h>
+int main()/*
+{
+    int x,y;
+    scanf("%d %d",&x,&y);
+    printf("%d %d",y,x);
+}*/
+//print square and cube
+/*
+{
+    int n;
+    scanf("%d %d",&n);
+    printf("%d %d",n*n,n*n*n);
+}*/
+//divide two integer
+/*
+{
+    int a=23;
+    int b=35;
+    scanf("%d %d",&a,&b);
+    printf("%.16d %.16d",a/b);
+}*/
+//print middle last expect last digit
+/*
+{
+    int n;
+    scanf("%d",&n);
+    printf("%d %d %d",n%10,n/10,(n/10)%10);
+}*/
