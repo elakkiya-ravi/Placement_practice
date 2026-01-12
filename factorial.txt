@@ -1,0 +1,71 @@
+#include <stdio.h>
+int main()
+{
+    int n, itr = 1;
+    int odd = 0, even = 0;
+
+    scanf("%d", &n);
+
+    while(itr <= n)
+    {
+        if(itr % 2 == 0)
+            even++;
+        else
+            odd++;
+
+        itr++;
+    }
+
+    printf("odd=%d\n", odd);
+    printf("even=%d\n", even);
+
+    return 0;
+}
+//factorial
+#include <stdio.h>
+
+int main()
+{
+    int n, itr = 1;
+    int fact = 1;
+
+    scanf("%d", &n);
+
+    while (itr <= n)
+    {
+        fact = fact * itr;
+        itr++;
+    }
+
+    printf("%d", fact);
+    return 0;
+}//factorial
+#include <stdio.h>
+
+int main() {
+    int n, digit, fact, sum = 0, i, org;
+
+    scanf("%d", &n);
+    org = n;   // store original number
+
+    while (n > 0) {
+        digit = n % 10;
+        fact = 1;
+
+        for (i = 1; i <= digit; i++) {
+            fact = fact * i;
+        }
+
+        sum = sum + fact;
+        n = n / 10;
+    }
+
+    if (sum == org)
+        printf("%d strong", org);
+    else
+        printf("%d not strong", org);
+
+    return 0;
+}
+
+

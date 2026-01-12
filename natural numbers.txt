@@ -1,0 +1,107 @@
+#include<stdio.h>
+int main()
+//print natural numbers
+/*{
+    int n;
+    scanf("%d",&n);
+    int itr;
+    itr=1;
+    while(itr<=10)
+    {
+        printf("%d",itr);//only odd numbers
+        itr=itr+2;
+    }
+}*/
+//print the count of the numbers
+/*
+{
+    int n,itr;
+    itr=1;
+    int odd=0;
+    int even=0;
+    scanf("%d", &n);
+
+    while(itr <= n)
+    {
+        if(itr % 2 == 0)
+            even+=1;
+        else
+            odd+=1;
+
+        itr+=1;
+    }
+
+    printf("odd=%d\n", odd);
+    printf("even=%d\n", even);
+
+    return 0;
+}*/
+//reverse the number
+/*{
+    int n,itr;
+    itr=10;
+    scanf("%d",&n);
+    while(itr>0)
+    {
+        printf("%d",itr);
+        itr=itr-1;
+    }
+    return 0;
+}*/
+//factorial
+/*{
+   int n;
+   scanf("%d",&n);
+   long long fact=1;
+   scanf("%lld",&fact);
+   int itr=1;
+   while(fact<=0)
+    {
+        printf("%d",fact*=itr);
+        itr+=1;
+    }
+    printf("%lld",fact);
+    return 0;
+}*/
+/*
+{
+    int n;
+    scanf("%d",&n);
+    while(n!=0);
+    printf("%d",n%10);
+    n=n/10;
+}*/
+/*
+{
+    int n;
+    scanf("%d",&n);
+    int temp,fact,sum;
+    sum=0;
+    while(n!=0);
+    {
+        int dig;
+        dig=num%10;
+        fact=1;
+        for (int itr=1;i<=dig;itr+=1;
+        fact*=itr;
+        num/=10;
+        sum+=fact;
+    }
+    if(sum==temp)
+        printf("Strong:");
+    else
+        printf("Not strong");
+
+}*/
+{
+    int num;
+    scanf("%d",&num);
+    int itr;
+    while(itr<=1)
+    {
+        if(num%2!=0)
+            itr+=1;
+    }
+    printf("%",itr);
+}
+
